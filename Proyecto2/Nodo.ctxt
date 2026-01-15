@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Nodo
+comment1.params=
+comment1.target=Nodo()
+comment2.params=ch
+comment2.target=void\ add(java.lang.Character)
+comment3.params=ch
+comment3.target=boolean\ itemFound(java.lang.Character)
+comment4.params=ch
+comment4.target=Nodo\ getItem(java.lang.Character)
+comment5.params=defs
+comment5.target=void\ addDefinitions(java.lang.String[])
+comment6.params=
+comment6.target=java.lang.String[]\ getDefinitions()
+numComments=7

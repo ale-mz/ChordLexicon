@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Trie
+comment1.params=
+comment1.target=Trie()
+comment2.params=word\ definitions
+comment2.target=void\ insert(java.lang.String,\ java.lang.String[])
+comment3.params=word
+comment3.target=java.lang.String[]\ search(java.lang.String)
+numComments=4
